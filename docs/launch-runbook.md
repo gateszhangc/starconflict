@@ -42,8 +42,9 @@ kubectl apply -f deploy/argocd/application.yaml
 ## Cloudflare And GSC
 
 - Delegate `starconflict.homes` nameservers from Porkbun to Cloudflare.
-- Create apex `A` record for `starconflict.homes` -> `89.167.61.228`.
+- Create apex `A` record for `starconflict.homes` -> `144.91.77.245`.
 - Create `www` `CNAME` -> `starconflict.homes`.
+- Enable Cloudflare proxy on both records after nameserver cutover.
 - Keep GA4 and Clarity disabled for this project.
 - Verify `sc-domain:starconflict.homes` in Google Search Console.
 - Submit `https://starconflict.homes/sitemap.xml`.
