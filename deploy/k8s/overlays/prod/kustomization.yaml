@@ -15,4 +15,4 @@ labels:
 images:
   - name: starconflict
     newName: registry.144.91.77.245.sslip.io/starconflict
-    newTag: bootstrap
+    newTag: 51b63b7c2c5ce532b70c911cb8da9c6ab2f1360c
