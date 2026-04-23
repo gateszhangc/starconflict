@@ -1,11 +1,10 @@
 {
-  "name": "Artemis II Wallpaper",
-  "short_name": "Artemis II",
-  "description": "Independent editorial collection of Artemis II wallpapers using publicly released NASA imagery with source credit.",
+  "name": "Star Conflict Guide",
+  "short_name": "Star Conflict",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#050912",
-  "theme_color": "#050912",
+  "background_color": "#06101b",
+  "theme_color": "#08111d",
   "icons": [
     {
       "src": "/assets/brand/favicon.png",
@@ -14,8 +13,9 @@
     },
     {
       "src": "/assets/brand/apple-touch-icon.png",
-      "sizes": "180x180",
+      "sizes": "512x512",
       "type": "image/png"
     }
   ]
 }
+

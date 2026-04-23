@@ -1,41 +1,71 @@
 const topbar = document.querySelector("[data-topbar]");
-const filterButtons = Array.from(document.querySelectorAll(".filter-button"));
-const wallpaperCards = Array.from(document.querySelectorAll(".wallpaper-card"));
-const resultsCount = document.querySelector("[data-results-count]");
-const yearNode = document.querySelector("#current-year");
+const yearNode = document.querySelector("[data-year]");
+const revealNodes = document.querySelectorAll("[data-reveal]");
+const sectionNodes = document.querySelectorAll("main section[id]");
+const navLinks = document.querySelectorAll('.nav a[href^="#"]');
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
-const updateResults = (filter) => {
-  let visible = 0;
-
-  wallpaperCards.forEach((card) => {
-    const tags = (card.dataset.tags || "").split(" ");
-    const matches = filter === "all" || tags.includes(filter);
-    card.hidden = !matches;
-    if (matches) visible += 1;
-  });
-
-  if (resultsCount) {
-    resultsCount.textContent = `Showing ${visible} wallpaper${visible === 1 ? "" : "s"}`;
+const updateTopbar = () => {
+  if (!topbar) {
+    return;
   }
+
+  topbar.classList.toggle("is-scrolled", window.scrollY > 12);
 };
 
-filterButtons.forEach((button) => {
-  button.addEventListener("click", () => {
-    filterButtons.forEach((entry) => entry.classList.remove("is-active"));
-    button.classList.add("is-active");
-    updateResults(button.dataset.filter || "all");
+const markSection = (id) => {
+  navLinks.forEach((link) => {
+    if (link.getAttribute("href") === `#${id}`) {
+      link.setAttribute("aria-current", "true");
+    } else {
+      link.removeAttribute("aria-current");
+    }
   });
-});
+};
 
 if (yearNode) {
   yearNode.textContent = new Date().getFullYear();
 }
 
-const handleScroll = () => {
-  if (!topbar) return;
-  topbar.classList.toggle("is-scrolled", window.scrollY > 12);
-};
+updateTopbar();
+window.addEventListener("scroll", updateTopbar, { passive: true });
 
-window.addEventListener("scroll", handleScroll, { passive: true });
-handleScroll();
-updateResults("all");
+if (reduceMotion.matches) {
+  revealNodes.forEach((node) => node.classList.add("is-visible"));
+} else {
+  const revealObserver = new IntersectionObserver(
+    (entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    {
+      threshold: 0.18
+    }
+  );
+
+  revealNodes.forEach((node) => revealObserver.observe(node));
+}
+
+if (sectionNodes.length > 0 && navLinks.length > 0) {
+  const sectionObserver = new IntersectionObserver(
+    (entries) => {
+      const activeEntry = entries
+        .filter((entry) => entry.isIntersecting)
+        .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+
+      if (activeEntry) {
+        markSection(activeEntry.target.id);
+      }
+    },
+    {
+      rootMargin: "-35% 0px -45% 0px",
+      threshold: [0.2, 0.4, 0.7]
+    }
+  );
+
+  sectionNodes.forEach((node) => sectionObserver.observe(node));
+}

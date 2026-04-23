@@ -1,0 +1,84 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="coreGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(512 512) rotate(90) scale(292)">
+      <stop offset="0" stop-color="#E9F5FF"/>
+      <stop offset="0.22" stop-color="#87DAFF"/>
+      <stop offset="0.52" stop-color="#235A84"/>
+      <stop offset="1" stop-color="#09131E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="orbitStroke" x1="201" y1="196" x2="830" y2="832" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8BE1FF"/>
+      <stop offset="0.54" stop-color="#EDF5FF"/>
+      <stop offset="1" stop-color="#FF9E5A"/>
+    </linearGradient>
+    <filter id="softGlow" x="98" y="98" width="828" height="828" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="hardGlow" x="278" y="278" width="468" height="468" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <circle cx="512" cy="512" r="212" fill="url(#coreGlow)"/>
+  <g opacity="0.32" filter="url(#softGlow)">
+    <circle cx="512" cy="512" r="286" stroke="#7FDBFF" stroke-width="24"/>
+  </g>
+
+  <g opacity="0.88">
+    <path d="M512 154V292" stroke="#6AD6FF" stroke-width="15" stroke-linecap="round"/>
+    <path d="M512 732V870" stroke="#6AD6FF" stroke-width="15" stroke-linecap="round"/>
+    <path d="M154 512H292" stroke="#6AD6FF" stroke-width="15" stroke-linecap="round"/>
+    <path d="M732 512H870" stroke="#6AD6FF" stroke-width="15" stroke-linecap="round"/>
+  </g>
+
+  <g opacity="0.5">
+    <circle cx="512" cy="512" r="350" stroke="#355C82" stroke-width="3" stroke-dasharray="10 18"/>
+    <circle cx="512" cy="512" r="286" stroke="url(#orbitStroke)" stroke-width="10" stroke-linecap="round" stroke-dasharray="392 76 214 88 284 130"/>
+  </g>
+
+  <path
+    d="M210 337C290 252 397 205 512 205C627 205 735 252 814 337"
+    stroke="#EAF5FF"
+    stroke-width="5"
+    stroke-linecap="round"
+    opacity="0.72"
+  />
+  <path
+    d="M814 687C734 772 627 819 512 819C397 819 290 772 210 687"
+    stroke="#EAF5FF"
+    stroke-width="5"
+    stroke-linecap="round"
+    opacity="0.28"
+  />
+
+  <g opacity="0.9">
+    <circle cx="311" cy="307" r="15" fill="#FF9E5A"/>
+    <circle cx="707" cy="716" r="15" fill="#FF9E5A"/>
+    <circle cx="746" cy="284" r="11" fill="#7EDBFF"/>
+    <circle cx="284" cy="744" r="11" fill="#7EDBFF"/>
+  </g>
+
+  <g filter="url(#hardGlow)">
+    <path
+      d="M512 312L560 464L712 512L560 560L512 712L464 560L312 512L464 464L512 312Z"
+      fill="#F4F9FF"
+      opacity="0.92"
+    />
+  </g>
+
+  <path
+    d="M512 334L550 474L690 512L550 550L512 690L474 550L334 512L474 474L512 334Z"
+    fill="#0B1724"
+    stroke="#EAF5FF"
+    stroke-width="12"
+  />
+  <path
+    d="M512 396L534 490L628 512L534 534L512 628L490 534L396 512L490 490L512 396Z"
+    fill="#FF9E5A"
+  />
+  <circle cx="512" cy="512" r="44" fill="#07101B" stroke="#7EDBFF" stroke-width="10"/>
+
+  <path d="M512 454V570" stroke="#EAF5FF" stroke-width="8" stroke-linecap="round"/>
+  <path d="M454 512H570" stroke="#EAF5FF" stroke-width="8" stroke-linecap="round"/>
+</svg>
+

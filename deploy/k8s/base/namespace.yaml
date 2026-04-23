@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: starconflict
+  labels:
+    app.kubernetes.io/name: starconflict
+    app.kubernetes.io/part-of: starconflict-site

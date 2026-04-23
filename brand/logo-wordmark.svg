@@ -1,0 +1,58 @@
+<svg width="1800" height="480" viewBox="0 0 1800 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lineGlow" x1="380" y1="120" x2="1690" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7EDBFF"/>
+      <stop offset="1" stop-color="#FF9E5A"/>
+    </linearGradient>
+    <linearGradient id="accentText" x1="680" y1="236" x2="1340" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EDF5FF"/>
+      <stop offset="0.55" stop-color="#BFE9FF"/>
+      <stop offset="1" stop-color="#7EDBFF"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1800" height="480" rx="48" fill="transparent"/>
+
+  <g transform="translate(58 28) scale(0.414)">
+    <use href="#logoMarkTemplate"/>
+  </g>
+
+  <defs>
+    <g id="logoMarkTemplate">
+      <circle cx="512" cy="512" r="212" fill="url(#coreGlow)"/>
+      <circle cx="512" cy="512" r="286" stroke="url(#orbitStroke)" stroke-width="10" stroke-linecap="round" stroke-dasharray="392 76 214 88 284 130" opacity="0.5"/>
+      <path d="M512 154V292" stroke="#6AD6FF" stroke-width="15" stroke-linecap="round"/>
+      <path d="M512 732V870" stroke="#6AD6FF" stroke-width="15" stroke-linecap="round"/>
+      <path d="M154 512H292" stroke="#6AD6FF" stroke-width="15" stroke-linecap="round"/>
+      <path d="M732 512H870" stroke="#6AD6FF" stroke-width="15" stroke-linecap="round"/>
+      <circle cx="311" cy="307" r="15" fill="#FF9E5A"/>
+      <circle cx="707" cy="716" r="15" fill="#FF9E5A"/>
+      <path d="M512 334L550 474L690 512L550 550L512 690L474 550L334 512L474 474L512 334Z" fill="#0B1724" stroke="#EAF5FF" stroke-width="12"/>
+      <path d="M512 396L534 490L628 512L534 534L512 628L490 534L396 512L490 490L512 396Z" fill="#FF9E5A"/>
+      <circle cx="512" cy="512" r="44" fill="#07101B" stroke="#7EDBFF" stroke-width="10"/>
+    </g>
+    <radialGradient id="coreGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(512 512) rotate(90) scale(292)">
+      <stop offset="0" stop-color="#E9F5FF"/>
+      <stop offset="0.22" stop-color="#87DAFF"/>
+      <stop offset="0.52" stop-color="#235A84"/>
+      <stop offset="1" stop-color="#09131E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="orbitStroke" x1="201" y1="196" x2="830" y2="832" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8BE1FF"/>
+      <stop offset="0.54" stop-color="#EDF5FF"/>
+      <stop offset="1" stop-color="#FF9E5A"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M380 120H1690" stroke="url(#lineGlow)" stroke-width="2"/>
+  <path d="M380 352H1690" stroke="#7EDBFF" stroke-opacity="0.24" stroke-width="2"/>
+
+  <text x="680" y="106" fill="#7EDBFF" font-family="AvenirNext-UltraLight" font-size="34" letter-spacing="10">EDITORIAL FIELD GUIDE</text>
+
+  <text x="678" y="226" fill="url(#accentText)" font-family="System-Font-Expanded-Bold" font-size="112" letter-spacing="14">STAR</text>
+  <text x="678" y="342" fill="#EDF5FF" font-family="System-Font-Expanded-Bold" font-size="112" letter-spacing="14">CONFLICT</text>
+  <text x="682" y="390" fill="#AFC1D8" font-family="AvenirNext-UltraLight" font-size="30" letter-spacing="3">FREE-TO-PLAY MMO SPACE COMBAT</text>
+
+  <path d="M1452 176H1698" stroke="#7EDBFF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M1452 306H1698" stroke="#FF9E5A" stroke-width="4" stroke-linecap="round"/>
+</svg>
