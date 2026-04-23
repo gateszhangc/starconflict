@@ -33,7 +33,7 @@ metadata:
 spec:
   ingressClassName: nginx
   tls:
-    - secretName: starconflict-www-tls
+    - secretName: starconflict-live-tls
       hosts:
         - www.starconflict.homes
   rules:
